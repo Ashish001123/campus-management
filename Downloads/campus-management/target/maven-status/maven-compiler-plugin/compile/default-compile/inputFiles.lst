@@ -1,0 +1,15 @@
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/model/Room.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/model/Faculty.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/controller/FacultyController.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/model/Student.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/repository/FacultyRepository.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/controller/LibraryController.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/model/Book.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/repository/StudentRepository.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/cli/TerminalRunner.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/CampusManagementApplication.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/controller/DashboardController.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/repository/LibraryRepository.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/controller/HostelController.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/controller/StudentController.java
+/Users/ashish/Downloads/campus-management/src/main/java/com/ashish/campus/repository/HostelRepository.java

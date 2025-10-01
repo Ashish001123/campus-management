@@ -1,0 +1,28 @@
+USE campusmanagementdb;
+
+CREATE TABLE IF NOT EXISTS student (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255),
+    email VARCHAR(255),
+    course VARCHAR(255)
+);
+
+CREATE TABLE IF NOT EXISTS faculty (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255),
+    department VARCHAR(255),
+    email VARCHAR(255)
+);
+
+CREATE TABLE IF NOT EXISTS book (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(255),
+    author VARCHAR(255),
+    issued BOOLEAN DEFAULT FALSE
+);
+
+CREATE TABLE IF NOT EXISTS room (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    room_no VARCHAR(50),
+    occupant VARCHAR(255)
+);

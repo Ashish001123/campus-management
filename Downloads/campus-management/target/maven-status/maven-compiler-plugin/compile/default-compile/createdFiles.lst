@@ -1,0 +1,15 @@
+com/ashish/campus/controller/FacultyController.class
+com/ashish/campus/CampusManagementApplication.class
+com/ashish/campus/repository/HostelRepository.class
+com/ashish/campus/controller/HostelController.class
+com/ashish/campus/repository/StudentRepository.class
+com/ashish/campus/controller/LibraryController.class
+com/ashish/campus/cli/TerminalRunner.class
+com/ashish/campus/model/Room.class
+com/ashish/campus/controller/DashboardController.class
+com/ashish/campus/repository/LibraryRepository.class
+com/ashish/campus/repository/FacultyRepository.class
+com/ashish/campus/model/Book.class
+com/ashish/campus/controller/StudentController.class
+com/ashish/campus/model/Student.class
+com/ashish/campus/model/Faculty.class
